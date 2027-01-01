@@ -1,0 +1,18 @@
+let arr=[10,20,30,40,50,"Kowshik","Abhi",true,10,20];
+// arr.push(60,70,80,"Kowshik")
+// arr.pop()
+// arr.unshift(10,20,"Kowshik")
+// arr.shift()
+// arr.splice(-1,"kowshik","jeevan","Ustav")
+// arr.slice(1,4); we can't do like this
+// console.log(arr.slice(1,3))
+// console.log(arr.slice(1,3))
+// console.log(arr.reverse())
+// console.log(arr)
+// console.log(arr.toString())
+// console.log(arr)
+// console.log(arr.toString())
+// console.log(arr.join(" 😎 "))
+// console.log(arr.indexOf(50))
+// console.log(arr.indexOf(20,2))
+console.log((arr.lastIndexOf(10)))
