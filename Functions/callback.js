@@ -1,6 +1,8 @@
-console.log(" RCB")
-setTimeout((function () {
-    console.log(" ee sala cup namde")
+function processTask(taskName, callback) {
+    console.log(`Starting: ${taskName}`);
+    callback();
+}
 
-}),300)
-console.log(" Jai Rcb")
+processTask("JavaScript callback", function () {
+    console.log("Callback executed successfully.");
+});
